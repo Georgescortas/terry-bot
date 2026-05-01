@@ -1,0 +1,55 @@
+# Terry — Moltis configuration template
+# Copy this file to moltis.toml and fill in your own API keys.
+# NEVER commit moltis.toml to git — it contains secrets.
+
+[server]
+bind = "0.0.0.0"
+port = 37847
+
+[providers.gemini]
+api_key = "YOUR_GEMINI_API_KEY"
+enabled = true
+
+[channels.telegram]
+enabled = true
+bot_token = "YOUR_TELEGRAM_BOT_TOKEN"
+dm_policy = "open"
+
+[voice.tts]
+enabled = false
+provider = "google"
+
+[voice.stt]
+enabled = true
+provider = "groq"
+
+[voice.stt.groq]
+api_key = "YOUR_GROQ_API_KEY"
+
+[identity]
+name = "Terry"
+emoji = "👻"
+theme = "chill smart dude"
+
+[user]
+name = "YOUR_NAME"
+timezone = "YOUR_TIMEZONE"
+
+[memory]
+style = "hybrid"
+backend = "builtin"
+
+[tools.exec]
+approval_mode = "auto"
+security_level = "permissive"
+host = "local"
+
+[tools.web.search]
+enabled = true
+
+[tools.web.fetch]
+enabled = true
+
+[tools.browser]
+enabled = true
+headless = true

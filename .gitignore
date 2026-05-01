@@ -1,0 +1,9 @@
+# Real config — contains API keys, NEVER commit this
+moltis.toml
+provider_keys.json
+
+# Moltis runtime data
+browser/
+certs/
+*.pem
+*.log
